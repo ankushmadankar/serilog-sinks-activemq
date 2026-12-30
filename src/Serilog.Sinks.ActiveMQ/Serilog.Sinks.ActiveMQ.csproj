@@ -6,7 +6,8 @@
 
     <PackageId>Serilog.Sinks.ActiveMQ</PackageId>
     <Version>0.1.0-alpha.2</Version>
-    <!-- TODO before publishing: set Authors and PackageLicenseExpression. -->
+    <Authors>Ankush Madankar</Authors>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
     <RepositoryUrl>https://github.com/ankushmadankar/serilog-sinks-activemq</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <Description>Serilog sink that writes log events in batches to an Apache ActiveMQ (Classic or Artemis) queue or topic.</Description>
