@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/Serilog.Sinks.ActiveMQ/Serilog.Sinks.ActiveMQ.csproj" />
+  <Project Path="test/Serilog.Sinks.ActiveMQ.Tests/Serilog.Sinks.ActiveMQ.Tests.csproj" />
+  <Project Path="sample/Sample/Sample.csproj" />
+</Solution>

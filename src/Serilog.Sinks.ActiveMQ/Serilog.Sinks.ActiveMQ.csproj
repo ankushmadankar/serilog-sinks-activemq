@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <RootNamespace>Serilog.Sinks.ActiveMQ</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <PackageId>Serilog.Sinks.ActiveMQ</PackageId>
+    <Version>0.1.0-alpha.2</Version>
+    <!-- TODO before publishing: set Authors and PackageLicenseExpression. -->
+    <RepositoryUrl>https://github.com/ankushmadankar/serilog-sinks-activemq</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <Description>Serilog sink that writes log events in batches to an Apache ActiveMQ (Classic or Artemis) queue or topic.</Description>
+    <PackageTags>serilog;sink;activemq;artemis;nms;openwire;logging</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageOutputPath>$(MSBuildThisFileDirectory)..\..\artifacts</PackageOutputPath>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Serilog" Version="4.2.0" />
+    <PackageReference Include="Apache.NMS.ActiveMQ" Version="2.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
